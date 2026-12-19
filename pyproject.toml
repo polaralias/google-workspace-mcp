@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
   "cryptography>=44.0.0",
-  "fastmcp>=3.1.0",
+  "fastmcp==4.2.3",
   "gkeepapi>=0.16.0",
   "gpsoauth>=2.0.0",
   "google-api-python-client>=2.170.0",
@@ -24,6 +24,7 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
 py-modules = [
+  "mcp_oauth",
   "auth_support",
   "calendar_dispatch",
   "contacts_dispatch",
